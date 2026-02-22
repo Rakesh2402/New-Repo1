@@ -139,4 +139,12 @@ Unstage a file (move it back from staging area to working directory).
 git restore --staged README.md        # Unstage a specific file
 git restore --staged .                # Unstage everything
 
+git squash
+git stash
+git stash pop
+git merge
+hit rebase
+git pull orgin main / dev
+git pull orgin main /dev
+
 

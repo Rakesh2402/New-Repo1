@@ -149,3 +149,12 @@ git pull orgin main /dev
 
 adding somemore changes to see what git diff does
 
+
+Branching Commands
+
+1 git branch - lists all branch
+2 git checkout -b feature 1 - ceates new branch called as feature1
+3 git checkout branchname - switches branch to give branchname
+4- gitlog -give all logs
+5 git log --oneline gives all log in  conolidated form
+
